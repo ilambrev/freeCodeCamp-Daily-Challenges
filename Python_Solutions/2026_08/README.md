@@ -233,3 +233,32 @@ Input: is_valid_nonogram([3, 2, 3], [0, 0, 0, 1, 0, 0, 1, 0, 0, 0]) => Output: F
 #
 
 <br />
+
+# 2026.08.08 Challenge - Bucket Fill 2
+
+My solution -> *[2026_08_08_bucket_fill_2](2026_08_08_bucket_fill_2.py)*
+
+## **_Task condition:_**
+
+Given a `2D` grid of single-letter color strings and a target color, return the minimum number of flood fill `"clicks"` needed to make the entire grid the target color.
+
+- Each click changes the clicked cell's color and the entire region of connected cells of the same color with the target color.
+- Cells are connected horizontally and vertically (not diagonally).
+
+### **_Examples_**
+
+```
+Input: bucket_fill([["R", "R"], ["R", "R"]], "G") => Output: 1
+
+Input: bucket_fill([["B", "B", "B"], ["B", "B", "B"], ["B", "B", "B"]], "B") => Output: 0
+
+Input: bucket_fill([["G", "Y", "Y"], ["G", "Y", "G"], ["Y", "Y", "G"]], "R") => Output: 3
+
+Input: bucket_fill([["G", "G", "P", "Y"], ["O", "P", "P", "P"], ["O", "O", "P", "G"], ["G", "O", "O", "G"]], "P") => Output: 5
+
+Input: bucket_fill([["G", "G", "C", "C", "O"], ["B", "Y", "B", "Y", "O"], ["B", "J", "O", "J", "B"], ["G", "Y", "Y", "Y", "B"], ["G", "P", "P", "G", "G"]], "Y") => Output: 12
+```
+
+#
+
+<br />
