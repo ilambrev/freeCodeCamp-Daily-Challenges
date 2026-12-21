@@ -252,6 +252,53 @@ Input: triage_issue("improve security", ["enhancement", "discussing"]) => Output
 
 <br />
 
+# 2026.07.11 Challenge - Five Dice
+
+My solution -> *[2026_07_11_five_dice](2026_07_11_five_dice.py)*
+
+## **_Task condition:_**
+
+Given an array of five dice with values `1-6`, return the best possible hand.
+
+Here are the hands ranked lowest to highest:
+
+| Hand              | Description                       |
+| :---------------: | :-------------------------------: |
+| "no pair"         | No pair or better                 |
+| "pair"            | Two dice with the same value      |
+| "two pair"        | Two different pairs               |
+| "three of a kind" | Three dice with the same value    |
+| "small straight"  | Four consecutive values           |
+| "large straight"  | Five consecutive values           |
+| "full house"      | Three of a kind and a pair        |
+| "four of a kind"  | Four dice with the same value     |
+| "five of a kind"  | All five dice with the same value |
+
+### **_Examples_**
+
+```
+Input: five_dice([1, 1, 1, 1, 1]) => Output: "five of a kind"
+
+Input: five_dice([5, 5, 5, 6, 5]) => Output: "four of a kind"
+
+Input: five_dice([2, 5, 6, 4, 3]) => Output: "large straight"
+
+Input: five_dice([4, 3, 3, 3, 1]) => Output: "three of a kind"
+
+Input: five_dice([4, 6, 2, 6, 5]) => Output: "pair"
+
+Input: five_dice([1, 4, 5, 6, 2]) => Output: "no pair"
+
+Input: five_dice([1, 3, 4, 6, 2]) => Output: "small straight"
+
+Input: five_dice([2, 2, 5, 2, 5]) => Output: "full house"
+
+Input: five_dice([6, 4, 5, 6, 4]) => Output: "two pair"
+```
+#
+
+<br />
+
 # 2026.07.12 Challenge - Horoscope Match
 
 My solution -> *[2026_07_12_horoscope_match](2026_07_12_horoscope_match.py)*
