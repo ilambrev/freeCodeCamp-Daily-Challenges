@@ -158,6 +158,33 @@ Input: get_allergen_friendly_meals([["oatmeal", ["nuts"]], ["pancakes", ["wheat"
 
 <br />
 
+# 2026.05.07 Challenge - Longest Common Substring
+
+My solution -> *[2026_05_07_longest_common_substring](2026_05_07_longest_common_substring.py)*
+
+## **_Task condition:_**
+
+Given a string, return the longest substring that appears more than once.
+
+- The substrings can overlap.
+
+### **_Examples_**
+
+```
+Input: get_longest_substring("abracadabra") => Output: "abra"
+
+Input: get_longest_substring("hello world hello") => Output: "hello"
+
+Input: get_longest_substring("mississippi") => Output: "issi"
+
+Input: get_longest_substring("ha ha ha ha ha ha ha") => Output: "ha ha ha ha ha ha"
+
+Input: get_longest_substring("the quick brown fox jumped over the lazy dog that the quick brown fox jumped over") => Output: "the quick brown fox jumped over"
+```
+#
+
+<br />
+
 # 2026.05.09 Challenge - Transposed Matrix
 
 My solution -> *[2026_05_09_transposed_matrix](2026_05_09_transposed_matrix.py)*
