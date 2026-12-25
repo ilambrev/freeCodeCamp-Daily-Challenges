@@ -200,6 +200,42 @@ Input: palindrome_locator("11100111") => Output: "00"
 
 <br />
 
+# 2026.04.08 Challenge - FizzBuzz Validator
+
+My solution -> *[2026_04_08_fizz_buzz_validator](2026_04_08_fizz_buzz_validator.py)*
+
+## **_Task condition:_**
+
+Given an array of sequential integers, with multiples of `3` and `5` replaced, determine if it's a valid `FizzBuzz` sequence.
+
+In a valid `FizzBuzz` sequence:
+
+- Multiples of `3` are replaced with `"Fizz"`.
+- Multiples of `5` are replaced with `"Buzz"`.
+- Multiples of both `3` and `5` are replaced with `"FizzBuzz"`.
+- All other numbers remain as integers.
+
+### **_Examples_**
+
+```
+Input: is_fizz_buzz([1, 2, "Fizz", 4, "Buzz"]) => Output: True
+
+Input: is_fizz_buzz([13, 14, "FizzBuzz", 16, 17]) => Output: True
+
+Input: is_fizz_buzz([1, 2, "Fizz", 4, 5]) => Output: False
+
+Input: is_fizz_buzz(["FizzBuzz", 16, 17, "Fizz", 19, "Buzz"]) => Output: True
+
+Input: is_fizz_buzz([1, 2, "Fizz", "Buzz", 5]) => Output: False
+
+Input: is_fizz_buzz([97, 98, "Buzz", "Fizz", 101, "Fizz", 103]) => Output: False
+
+Input: is_fizz_buzz(["Fizz", "Buzz", 101, "Fizz", 103, 104, "FizzBuzz"]) => Output: True
+```
+#
+
+<br />
+
 # 2026.04.09 Challenge - Next Bingo Number
 
 My solution -> *[2026_04_09_next_bingo_number](2026_04_09_next_bingo_number.py)*
@@ -776,7 +812,16 @@ Given a word, return its score using a standard letter-value table:
 | W      | 23    |
 | X      | 24    |
 | Y      | 25    |
-| Z      | 26    |
+| Z      | 26    |In a distant galaxy, parsecs are used to measure both time and distance. Given an integer number of parsecs, return its equivalent in time or distance.
+
+    If the given integer is odd, it represents time. If it's even, it represents distance.
+
+Use these conversion rates:
+Parsecs 	Time/Distance
+1 	2 hours
+2 	6 light years
+
+Return the converted value as an integer.
 
 - Upper and lowercase letters have the same value.
 
